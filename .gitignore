@@ -9,4 +9,5 @@
 locale
 queries.txt*
 .history
-.vscode
+config.bat
+node_modules
